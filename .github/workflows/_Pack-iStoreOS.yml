@@ -69,7 +69,7 @@ jobs:
 
       - name: 🧱 打包iStoreOS固件（ophub）
         if: inputs.package_action == 'ophub'
-        uses: yyf127/amlogic-s9xxx-openwrt@e43c60b0f7bf6aa4c0f4cbeea900027fcfd15f7d
+        uses: yyf127/amlogic-s9xxx-openwrt@e63588214436f8145168787bab8fb3f36c18b42b
         with:
           openwrt_path: ${{ steps.find_rootfs.outputs.file }}
           openwrt_board: ${{ inputs.openwrt_board }}
