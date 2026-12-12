@@ -50,6 +50,7 @@ ht2
 hugsun-x99
 ipc-r
 jp-tvbox
+kickpi-k2b-v2
 king3399
 kylin3399
 lckfb-tspi
