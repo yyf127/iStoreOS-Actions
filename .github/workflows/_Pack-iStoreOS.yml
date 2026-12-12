@@ -69,15 +69,15 @@ jobs:
 
       - name: 🧱 打包iStoreOS固件（ophub）
         if: inputs.package_action == 'ophub'
-        uses: ophub/amlogic-s9xxx-openwrt@c27a1dec98f1cd8f0212297e629243b35fa98534
+        uses: yyf127/amlogic-s9xxx-openwrt@e43c60b0f7bf6aa4c0f4cbeea900027fcfd15f7d
         with:
           openwrt_path: ${{ steps.find_rootfs.outputs.file }}
           openwrt_board: ${{ inputs.openwrt_board }}
           openwrt_kernel: ${{ inputs.openwrt_kernel }}
           auto_kernel: ${{ inputs.auto_kernel }}
-          kernel_repo: ophub/kernel
+          kernel_repo: yyf127/kernel
           kernel_usage: stable
-          builder_name: kwonelee
+          builder_name: yyf127-k2b
 
       - name: 🧱 打包iStoreOS固件（Kwonelee）
         if: inputs.package_action == 'kwonelee'
